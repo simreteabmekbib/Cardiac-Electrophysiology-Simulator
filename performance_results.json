@@ -1,0 +1,178 @@
+{
+  "strong_scaling": {
+    "1D": {
+      "1x1": {
+        "gflops": 7.521,
+        "bandwidth": 8.596,
+        "elapsed": 90.458,
+        "iterations": 23173.0,
+        "l2norm": 0.498186,
+        "max": 0.979365
+      },
+      "2x1": {
+        "gflops": 10.489,
+        "bandwidth": 11.988,
+        "elapsed": 64.862,
+        "iterations": 23173.0,
+        "l2norm": 0.498186,
+        "max": 0.979365
+      },
+      "4x1": {
+        "gflops": 11.137,
+        "bandwidth": 12.728,
+        "elapsed": 61.093,
+        "iterations": 23173.0,
+        "l2norm": 0.498186,
+        "max": 0.979365
+      },
+      "8x1": {
+        "gflops": 11.554,
+        "bandwidth": 13.205,
+        "elapsed": 58.883,
+        "iterations": 23173.0,
+        "l2norm": 0.498186,
+        "max": 0.979365
+      }
+    },
+    "2D": {
+      "1x1": {
+        "gflops": 7.282,
+        "bandwidth": 8.322,
+        "elapsed": 93.435,
+        "iterations": 23173.0,
+        "l2norm": 0.498186,
+        "max": 0.979365
+      },
+      "1x2": {
+        "gflops": 11.213,
+        "bandwidth": 12.815,
+        "elapsed": 60.675,
+        "iterations": 23173.0,
+        "l2norm": 0.498186,
+        "max": 0.979365
+      },
+      "2x2": {
+        "gflops": 11.098,
+        "bandwidth": 12.683,
+        "elapsed": 61.307,
+        "iterations": 23173.0,
+        "l2norm": 0.498186,
+        "max": 0.979365
+      },
+      "2x4": {
+        "gflops": 11.945,
+        "bandwidth": 13.651,
+        "elapsed": 56.959,
+        "iterations": 23173.0,
+        "l2norm": 0.498186,
+        "max": 0.979365
+      }
+    }
+  },
+  "communication": [
+    {
+      "n": 1024,
+      "time_with": 58.154,
+      "time_without": 57.122,
+      "overhead": 0.017745984798982074
+    },
+    {
+      "n": 724,
+      "time_with": 10.831,
+      "time_without": 9.38,
+      "overhead": 0.13396731603730022
+    },
+    {
+      "n": 511,
+      "time_with": 3.051,
+      "time_without": 1.541,
+      "overhead": 0.4949196984595215
+    }
+  ],
+  "hybrid": {
+    "mpi_only": {
+      "1": {
+        "gflops": 7.288,
+        "bandwidth": 8.33,
+        "elapsed": 93.348,
+        "iterations": 23173.0,
+        "l2norm": 0.498186,
+        "max": 0.979365
+      },
+      "2": {
+        "gflops": 11.133,
+        "bandwidth": 12.723,
+        "elapsed": 61.113,
+        "iterations": 23173.0,
+        "l2norm": 0.498186,
+        "max": 0.979365
+      },
+      "4": {
+        "gflops": 10.707,
+        "bandwidth": 12.236,
+        "elapsed": 63.546,
+        "iterations": 23173.0,
+        "l2norm": 0.498186,
+        "max": 0.979365
+      },
+      "8": {
+        "gflops": 11.611,
+        "bandwidth": 13.27,
+        "elapsed": 58.594,
+        "iterations": 23173.0,
+        "l2norm": 0.498186,
+        "max": 0.979365
+      }
+    },
+    "hybrid": {
+      "2x2": {
+        "gflops": 11.859,
+        "bandwidth": 13.553,
+        "elapsed": 57.372,
+        "iterations": 23173.0,
+        "l2norm": 0.498186,
+        "max": 0.979365
+      },
+      "2x4": {
+        "gflops": 11.638,
+        "bandwidth": 13.301,
+        "elapsed": 58.46,
+        "iterations": 23173.0,
+        "l2norm": 0.498186,
+        "max": 0.979365
+      },
+      "2x8": {
+        "gflops": 11.423,
+        "bandwidth": 13.054,
+        "elapsed": 59.563,
+        "iterations": 23173.0,
+        "l2norm": 0.498186,
+        "max": 0.979365
+      },
+      "4x2": {
+        "gflops": 10.991,
+        "bandwidth": 12.561,
+        "elapsed": 61.9,
+        "iterations": 23173.0,
+        "l2norm": 0.498186,
+        "max": 0.979365
+      },
+      "4x4": {
+        "gflops": 11.481,
+        "bandwidth": 13.121,
+        "elapsed": 59.261,
+        "iterations": 23173.0,
+        "l2norm": 0.498186,
+        "max": 0.979365
+      },
+      "8x2": {
+        "gflops": 9.678,
+        "bandwidth": 11.061,
+        "elapsed": 70.297,
+        "iterations": 23173.0,
+        "l2norm": 0.498186,
+        "max": 0.979365
+      }
+    }
+  }
+}
